@@ -1,0 +1,9 @@
+/build/*.data.unityweb
+  Content-Encoding: gzip
+  Content-Type: application/octet-stream
+/build/*.framework.js.unityweb
+  Content-Encoding: gzip
+  Content-Type: application/javascript
+/build/*.wasm.unityweb
+  Content-Encoding: gzip
+  Content-Type: application/wasm
